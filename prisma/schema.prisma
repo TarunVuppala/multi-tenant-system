@@ -7,6 +7,11 @@ datasource db {
   directUrl = env("DIRECT_URL")
 }
 
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "windows"]
+}
+
 model Tenant {
   id        String     @id @default(cuid())
   name      String
