@@ -1,8 +1,10 @@
+import { Tenant, User } from "@prisma/client";
+
 declare global {
   namespace Express {
     interface Request {
-      tenant?: any;
-      authUser?: any;
+      tenant?: Tenant;
+      authUser?: User;
     }
   }
 }
